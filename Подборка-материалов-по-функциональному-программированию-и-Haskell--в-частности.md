@@ -8,3 +8,4 @@
 
 Реализация имитационного моделирования на функциональных языках
 * [Бибилиотека Aivika](https://www.fpcomplete.com/user/NCrashed/aivika-1-1)
+* [Подборка статей по ФП](https://www.fpcomplete.com/user/edwardk)
