@@ -9,3 +9,6 @@
 Реализация имитационного моделирования на функциональных языках
 * [Бибилиотека Aivika](https://www.fpcomplete.com/user/NCrashed/aivika-1-1)
 * [Подборка статей по ФП](https://www.fpcomplete.com/user/edwardk)
+
+# Интересные материалы
+[Некий человек пытается решать задачи для моделирования и прогнозирования работы роботов на финансовых рынках](http://np-soft.ru/npproject/research/index.htm)
